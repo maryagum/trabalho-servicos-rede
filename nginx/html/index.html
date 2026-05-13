@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca Grupo 3</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; background: #f4f4f9; }
+        section { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        input { padding: 8px; margin: 5px; }
+        button { padding: 8px 15px; cursor: pointer; background: #2ecc71; color: white; border: none; border-radius: 4px; }
+        .btn-del { background: #e74c3c; margin-left: 10px; }
+    </style>
+</head>
+<body>
+    <h1>📚 Gestão de Biblioteca (Grupo 3)</h1>
+    
+    <section>
+        <h2>Cadastrar Autor</h2>
+        <input type="text" id="nomeAutor" placeholder="Nome do Autor">
+        <input type="text" id="nacio" placeholder="Nacionalidade">
+        <button onclick="addAutor()">Salvar Autor</button>
+    </section>
+
+    <section>
+        <h2>Cadastrar Livro</h2>
+        <input type="text" id="titulo" placeholder="Título do Livro">
+        <input type="number" id="ano" placeholder="Ano">
+        <input type="number" id="idAutor" placeholder="ID do Autor">
+        <button onclick="addLivro()">Salvar Livro</button>
+    </section>
+
+    <section>
+        <h2>Livros no Acervo</h2>
+        <ul id="lista"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
